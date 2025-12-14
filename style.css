@@ -1,0 +1,83 @@
+body {
+    font-family: 'Georgia', serif;
+    background-color: #fce4ec; /* Light pink background */
+    color: #333;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    text-align: center;
+}
+
+.container {
+    background-color: #ffffff;
+    padding: 50px;
+    border-radius: 20px;
+    box-shadow: 0 15px 30px rgba(255, 105, 180, 0.3); /* Pink shadow */
+    max-width: 500px;
+    width: 90%;
+    transition: transform 0.5s ease-in-out;
+}
+
+h1 {
+    color: #ff1493; /* Deep Pink (Diamond) */
+    font-size: 2.5em;
+    margin-bottom: 30px;
+}
+
+.button-group {
+    margin-top: 20px;
+}
+
+button {
+    font-size: 1.2em;
+    padding: 12px 25px;
+    margin: 10px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+    font-weight: bold;
+}
+
+.yes-btn {
+    background-color: #4CAF50; /* Green */
+    color: white;
+}
+
+.yes-btn:hover {
+    background-color: #45a049;
+    transform: scale(1.05);
+}
+
+.no-btn {
+    background-color: #f44336; /* Red */
+    color: white;
+}
+
+.no-btn:hover {
+    background-color: #da190b;
+    transform: scale(1.05);
+}
+
+.cancel-btn {
+    background-color: #ccc;
+    color: #333;
+}
+
+.cancel-btn:hover {
+    background-color: #bbb;
+    transform: scale(1.05);
+}
+
+/* Utility Class */
+.hidden {
+    display: none !important;
+}
+
+#responseMessage {
+    font-size: 1.8em;
+    font-style: italic;
+    color: #8a2be2; /* Blue violet */
+}
